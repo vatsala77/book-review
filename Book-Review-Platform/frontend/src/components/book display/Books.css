@@ -1,0 +1,40 @@
+.books {
+  width: 200px;
+  margin: 15px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #00000015;
+  transition: transform 0.3s ease;
+  animation: fadeIn 1s;
+  overflow: hidden;
+  background: #fff;
+}
+
+.books:hover {
+  transform: translateY(-5px);
+}
+
+.books-container {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  border-radius: 15px 15px 0 0;
+}
+
+.book-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.book-info {
+  padding: 10px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.book-info p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #333;
+}

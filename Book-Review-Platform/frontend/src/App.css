@@ -1,0 +1,22 @@
+body.light {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --btn-bg: #ffffff;
+    --btn-text: #000000;
+    --btn-border: #000000;
+}
+
+body.dark {
+    --bg-color: #303637;
+    --text-color: #f5f5f5;
+    --btn-bg: #303637;
+    --btn-text: #f5f5f5;
+    --btn-border: #f5f5f5;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+    font-family: 'Times New Roman', Times, serif;
+}
